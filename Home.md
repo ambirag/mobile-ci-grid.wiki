@@ -7,6 +7,7 @@
 * Android 6.0 (Moto X (2nd Generation))
 * Appium 1.6.0-beta3
 * ScalaTest Framework
+* ADB 1.0.36
 
 ## Pre Requisites
 ### 1. Install the following
