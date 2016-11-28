@@ -53,6 +53,8 @@
      2.3.2 Click the phone icon 
 
      2.3.3 Click "Serial Number" multiple time until you see UDID
+  
+     2.3.4 Go to http://localhost:9221/ and it should list your phone
  
     2.4. Exit the above command (CTRL + C or CTRL + Z) from step 1
 
