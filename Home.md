@@ -14,6 +14,10 @@
     Install xcode
    `Go to AppStore -> Search 'xcode' and install'
 
+      - Open Xcode and follow the prompt to complete the installation step
+
+      - sudo xcode-select -switch /Applications/Xcode.app (to select the Xcode)
+
    `xcode-select --install` (accept the prompts,this is to install command line tools)
 
    `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
@@ -34,7 +38,7 @@
 
 ### 2. Installing [ios-webkit-debug-prox](https://github.com/google/ios-webkit-debug-proxy)
   
-   `brew install —HEAD libimobiledevice`
+   `brew install --HEAD libimobiledevice`
 
    `brew install ios-webkit-debug-proxy`
 
