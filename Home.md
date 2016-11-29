@@ -40,8 +40,10 @@
   
    `brew install --HEAD libimobiledevice`
 
-   `brew install ios-webkit-debug-proxy`
+   `brew install iso-webkit-debug-proxy`
 
+   Debugging steps
+   `sudo chmod -R 777 /var/db/lockdown/` (if you get Could not connect to lockdownd. Exiting.: Broken pipe error)
 ### Making sure you device is connected to Mac
 
     2.1 First just run `ios_webkit_debug_proxy` 
